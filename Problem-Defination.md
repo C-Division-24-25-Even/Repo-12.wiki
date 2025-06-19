@@ -1,4 +1,0 @@
-### NEED STATEMENT
-The Scissor Jack Push Mechanism is a compact mechanical system designed to lift or lower loads with precision using a scissor linkage actuated by a linear pushing force. Commonly applied in automotive, industrial, and maintenance settings, it reduces manual effort and ensures safe vertical motion. The prototype integrates crank mechanisms, linkages, and supporting frames to achieve stable elevation and controlled descent. Key constraints include load-bearing capacity, mechanical efficiency, and dimensional stability. Safety aspects such as controlled motion and fail-safe locking are crucial. This project promotes interdisciplinary learning in kinematics, structural mechanics, and motion control, preparing students for practical applications in lifting systems and mechanical automation.
-
-### 1.SCISSOR JACK PUSH MECHANISM 
