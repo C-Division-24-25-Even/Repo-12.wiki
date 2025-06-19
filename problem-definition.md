@@ -1,16 +1,6 @@
 <img width="740" alt="image" src="https://github.com/user-attachments/assets/e9697720-e723-4712-a5cd-51d07e7c931a" />
 ## 🛠️ Activity 1 – User vs Designer Perspective (Team 12)
 
-| No. | Functions from User Perspective     | Functions from Designer Perspective                          |
-|-----|-------------------------------------|-------------------------------------------------------------|
-| 1   | Transport of Objects                | Machine should be user friendly                             |
-| 2   | Load carrying                       | Controlled vertical movement                                |
-| 3   | Easy to operate                     | Crank mechanism with motorized actuation                    |
-| 4   |                                     | Designing precise system for load lifting                   |
-| 5   |                                     | Choosing cost-effective materials for components            |
-| 6   |                                     | Safety and error handling                                   |
-| 7   |                                     | Payload management and stability                            |
-| 8   |                                     | Limit switches/sensor support                               |
 
 <html>
 <body>
