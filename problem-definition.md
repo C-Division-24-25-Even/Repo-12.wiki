@@ -2,14 +2,28 @@
 ## 🛠️ Activity 1 – User vs Designer Perspective (Team 12)
 
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-12.1 Design a lifting and pushing bot that can move lightweight objects from one place to another. It should reduce manual effort and work safely in indoor environments.
---
-12.2 Develop a semi-automatic bot that uses a scissor lift and crank mechanism to lift and push objects. The bot should handle up to 1kg, be battery-powered, easy to use, and stay within a 60cm × 40cm size and ₹3000 budget.
-12.3 Build a semi-automatic bot that lifts and pushes small loads using a scissor lift with crank movement. The bot should be compact, low-cost, and easy to operate. It must run on a battery, lift up to 1kg, and not need regular maintenance. Size should be under 60 × 40 cm and the cost under ₹3000. Speed or lifting height adjustments should be possible based on the need.
+## 📌 Problem Statement – Scissor Jack Lift and Push Bot
 
-<!--EndFragment-->
-</body>
-</html>
+### 12.1
+Design a lifting and pushing bot that can move lightweight objects from one place to another.  
+It should reduce manual effort and work safely in indoor environments.
+
+### 12.2
+Develop a **semi-automatic bot** that uses a **scissor lift** and **crank mechanism** to lift and push objects.  
+The bot should:
+- Handle loads up to **1 kg**
+- Be **battery-powered**
+- Be **easy to use**
+- Stay within a **60 cm × 40 cm** size
+- Remain within a **₹3000 budget**
+
+### 12.3
+Build a **semi-automatic bot** that lifts and pushes small loads using a **scissor lift with crank movement**.  
+Key specifications:
+- **Compact**, **low-cost**, and **user-friendly**
+- Operates on **battery**
+- **Lifting capacity:** Up to **1 kg**
+- **Low maintenance**
+- Size: Under **60 × 40 cm**
+- Cost: Under **₹3000**
+- Speed or lifting height should be **adjustable as needed**
