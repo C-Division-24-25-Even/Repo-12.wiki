@@ -61,3 +61,12 @@
 ### CASING/CONTROL PANEL
 - POWER ON/OFF  
 
+<img width="503" alt="image" src="https://github.com/user-attachments/assets/1513b499-de51-4fc9-b613-6778fd18a3a6" />
+
+<img width="633" alt="image" src="https://github.com/user-attachments/assets/c2240050-2fdf-4ed3-879c-940c959d1fd2" />
+
+<img width="596" alt="image" src="https://github.com/user-attachments/assets/c82900a4-a326-4ead-8251-c76c300bdd39" />
+
+<img width="554" alt="image" src="https://github.com/user-attachments/assets/ceb3fdc8-bc82-4473-821b-962eed4cbdea" />
+
+
